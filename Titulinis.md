@@ -1,0 +1,1 @@
+Sveiki atvykę į "IOT Maitinimo sistemos" informacinį tinklapį!
