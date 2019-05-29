@@ -15,3 +15,8 @@ Laukelių informacija:
 * **IP:** Maitinimo prietaiso IP adresas tinkle. Suteikiamas gamintojų
 * **User:** Vartotojo vardas, kuris jungsis prie sistemos (iš anksto nutariamas su gamintojais)
 * **Password:** Vartotojo slaptažodis, naudojamas prisijungti prie sistemos (iš anksto nutariamas su gamintojais)
+
+Prisijungus matomas žemiau pateiktas langas:
+2. Langas, matomas prisijungus prie sistemos
+
+![SecondScreenAndroid](https://scontent.fkun1-1.fna.fbcdn.net/v/t1.15752-9/60414888_457450011463757_6712571088036954112_n.png?_nc_cat=109&_nc_ht=scontent.fkun1-1.fna&oh=65a7b173487e92821dd3bfd7c4cc16b6&oe=5D9FB020)
