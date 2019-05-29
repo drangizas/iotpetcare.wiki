@@ -40,3 +40,4 @@ Sutvarkomi bei sukonfigūruojami kiti reikalingi parametrai.
 # Administravimo vadovas
 Sistema atkeliauja paruošta naudoti.
 Viskas, kuom reikia pasirūpinti vartotojui - elektros šaltinis (**Micro USB**, _3.3V-5V_)
+![MicroUSB](https://images-na.ssl-images-amazon.com/images/I/51djySNYPcL._SX425_.jpg)
