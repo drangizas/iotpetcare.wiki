@@ -30,3 +30,13 @@ Prisijungus matomas žemiau pateiktas langas:
 * **Feed now:** berti maistą _dabar_
 * **Auto:** berti maistą intervalu, nustatytu juostoje su slankiojančia reikšme (apatinis elementas)
 ***
+# Diegimo vadovas 
+Diegimas vykdomas gamintojo. 
+Įrenginys prijungiamas prie tinklo, suteikiamas IP adresas (IP adresas - prietaiso adresas, kuriuo galima jį pasiekti iš kitų prietaisų tinkle/internete).
+Sutvarkomi bei sukonfigūruojami kiti reikalingi parametrai.
+
+***
+
+# Administravimo vadovas
+Sistema atkeliauja paruošta naudoti.
+Viskas, kuom reikia pasirūpinti vartotojui - elektros šaltinis (**Micro USB**, _3.3V-5V_)
